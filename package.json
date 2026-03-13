@@ -1,0 +1,40 @@
+{
+  "name": "palyan-cli",
+  "version": "1.1.0",
+  "description": "Governance and operations CLI for multi-agent AI systems. Wraps Nervous System MCP (29 tools), Game MCP (4 tools), Ops MCP (8 tools), and agent dispatch into one command.",
+  "main": "bin/palyan.js",
+  "bin": {
+    "palyan": "./bin/palyan.js"
+  },
+  "scripts": {
+    "start": "node bin/palyan.js",
+    "test": "node bin/palyan.js --help"
+  },
+  "keywords": [
+    "mcp",
+    "governance",
+    "multi-agent",
+    "ai-safety",
+    "cli",
+    "nervous-system",
+    "a2a",
+    "agent-cards",
+    "drift-detection",
+    "compliance"
+  ],
+  "author": "Palyan Family AI System",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/palyan-family/palyan-cli"
+  },
+  "homepage": "https://github.com/palyan-family/palyan-cli#readme"
+}
